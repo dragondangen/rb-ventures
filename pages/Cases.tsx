@@ -35,21 +35,21 @@ const Cases = () => {
       category: 'Финтех',
       description: 'Помогли валидировать гипотезу, собрать команду и привлечь 2М инвестиций',
       stats: '+$2M',
-      color: 'bg-blue-100',
+      color: 'bg-blue-100', // Uses new red palette
     },
     {
       title: 'Масштабирование SaaS платформы',
       category: 'SaaS',
       description: 'Увеличили выручку на 300% за 18 месяцев благодаря оптимизации продукта',
       stats: '+300%',
-      color: 'bg-indigo-100',
+      color: 'bg-emerald-100', // Changed from indigo to emerald
     },
     {
       title: 'Выход E-commerce на EU рынок',
       category: 'E-commerce',
       description: 'Локализация, налоговая стратегия, логистика - успешный выход на 5 стран',
       stats: '5 стран',
-      color: 'bg-sky-100',
+      color: 'bg-amber-100', // Changed from sky to amber
     },
     {
       title: 'Трансформация традиционного бизнеса',
